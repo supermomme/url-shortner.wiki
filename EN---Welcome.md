@@ -1,0 +1,1 @@
+This is an URL Shortner. You can create urls and redirect them to another page.
