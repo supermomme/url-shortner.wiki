@@ -1,1 +1,6 @@
-Das ist ein URL Shortner der URL auf andere Seiten umleitet.
+* DE - German
+  * [Wilkommen](https://github.com/supermomme/url-shortner/wiki)
+  * [Installation](https://github.com/supermomme/url-shortner/wiki/DE-Installation)
+* EN - English
+  * [Welcome](https://github.com/supermomme/url-shortner/wiki/EN-Welcome)
+  * [Installation](https://github.com/supermomme/url-shortner/wiki/EN-Installation)
